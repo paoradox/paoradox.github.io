@@ -113,6 +113,7 @@
 
   // --- Repo Data ---
   const repos = {
+    "Python-Ermitanyo": "Ermitanyo: Highlight-to-Answer Overlay Tool", 
     "JS-Portable-DTR-LAN": "DTR Manager: Portable DTR System", 
     "JS-Portable-Queue-LAN": "Queue Manager: Portable Queueing System", 
     "Python-Pynal-Destination": "Pynal Destination: Location History Recorder App",
